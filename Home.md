@@ -3,15 +3,18 @@
 ```
 > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-1. **Install Cask**
+2. **Install Cask**
 ```
 > brew install cask
 ```
 ```
 > brew list --cask
 ```
-2. **Install Java**
-3. **Install Eclipse-JEE**
+3. **Install Java**
+```
+> brew install --cask java11
+```
+4. **Install Eclipse-JEE**
 ```
 > brew install --cask eclipse-jee
 ```
