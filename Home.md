@@ -12,4 +12,8 @@
 ```
 2. **Install Java**
 3. **Install Eclipse-JEE**
+```
+> brew install --cask eclipse-jee
+```
+
 
