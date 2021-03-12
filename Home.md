@@ -7,6 +7,9 @@
 ```
 > brew install cask
 ```
+```
+> brew list --cask
+```
 2. **Install Java**
 3. **Install Eclipse-JEE**
 
