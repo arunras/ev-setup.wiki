@@ -14,6 +14,15 @@
 ```
 > brew install --cask java11
 ```
+```
+> export CPPFLAGS="-I/usr/local/opt/openjdk@11/include"
+```
+```
+> export PATH="/usr/local/opt/openjdk@11/bin:$PATH"
+```
+```
+> java -version
+```
 4. **Install Eclipse-JEE**
 ```
 > brew install --cask eclipse-jee
